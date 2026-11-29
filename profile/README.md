@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://user-images.githubusercontent.com/52077360/236557434-fff0b0f9-c1f5-46af-8de2-cfc88d9733bb.png" alt="OpenAnime Banner" width="100%" />
@@ -26,7 +25,8 @@ Tools and frameworks engineered while powering OpenAnime, open for everyone to b
 
 | [Minion][1] | [![minion][2]][1] | [Oweb][3] | [![oweb][4]][3] |
 | :-: | :-: | :-: | :-: |
-| [Svelte TV][5] | <a href="https://github.com/rasterzero-dev/svelte-tv"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rasterzero-dev/svelte-tv/main/assets/banner_dark.png"><img src="https://raw.githubusercontent.com/rasterzero-dev/svelte-tv/main/assets/banner_white.png" alt="Svelte TV" /></picture></a> |  |  |
+| [Svelte TV][5] | <a href="https://github.com/rasterzero-dev/svelte-tv"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rasterzero-dev/svelte-tv/main/assets/banner_dark.png"><img src="https://raw.githubusercontent.com/rasterzero-dev/svelte-tv/main/assets/banner_white.png" alt="Svelte TV" /></picture></a> | [ESL][6] | [![esl][7]][6] |
+| [FSX][8] | [![fluent-svelte-extra][9]][8] |  |  |
 
 <div align="center">
   <br>
@@ -38,6 +38,10 @@ Tools and frameworks engineered while powering OpenAnime, open for everyone to b
 [3]: https://github.com/owebjs
 [4]: https://cdn.jsdelivr.net/gh/owebjs/.github@main/profile/banner.png
 [5]: https://github.com/rasterzero-dev/svelte-tv
+[6]: https://github.com/OpenAnime/ESL
+[7]: https://github.com/user-attachments/assets/348458f7-c876-4f34-b7c5-a116f0230600
+[8]: https://github.com/OpenAnime/fluent-svelte-extra
+[9]: https://github.com/user-attachments/assets/555c78fe-eb83-4cd1-8cb1-112386e1d77b
 
 <!--
 Banner by @rexulec
